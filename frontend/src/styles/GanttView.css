@@ -1,0 +1,78 @@
+.gantt-container {
+  padding: 20px;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.gantt-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+#gantt-chart {
+  min-height: 500px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* Style pour la popup personnalisée */
+.gantt-task-details {
+  background: #fff;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+}
+
+.gantt-task-details h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.gantt-task-details p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Boutons de contrôle */
+.gantt-controls {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.gantt-controls button {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background: #007bff;
+  color: #fff;
+}
+
+.gantt-controls button:hover {
+  background: #0056b3;
+}
+
+/* Couleurs des barres basées sur les classes d'état */
+.bar-wrapper.task-pending .bar {
+  fill: #d62728 !important; /* Rouge */
+}
+
+.bar-wrapper.task-in-progress .bar {
+  fill: #ff7f0e !important; /* Orange */
+}
+
+.bar-wrapper.task-completed .bar {
+  fill: #2ca02c !important; /* Vert */
+}
+
+.bar-wrapper.task-normal .bar {
+  fill: #4caf50; /* Vert par défaut */
+}
